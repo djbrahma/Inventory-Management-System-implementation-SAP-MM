@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="640" font-family="Segoe UI, Arial, sans-serif" font-size="13">
+  <rect width="1100" height="640" fill="#eff2f5"/>
+  <rect width="1100" height="34" fill="#354a5f"/>
+  <text x="14" y="22" fill="#ffffff" font-size="14" font-weight="bold">Goods Receipt — Purchase Order 4500000123</text>
+  <text x="900" y="22" fill="#cfd8e0">S4P · Client 300 · MIGO</text>
+  <rect y="34" width="1100" height="26" fill="#dfe6ec"/>
+  <text x="14" y="52" fill="#333">Goods Receipt&#160;&#160;&#160;Settings&#160;&#160;&#160;Environment&#160;&#160;&#160;System&#160;&#160;&#160;Help</text>
+  <rect y="60" width="1100" height="22" fill="#fff3cd"/>
+  <text x="14" y="76" fill="#8a6d3b" font-size="12">⚠ SIMULATED SCREEN MOCKUP — created for the TechMart case study; not a real SAP system capture</text>
+  <!-- action row -->
+  <g fill="#333">
+    <rect x="30" y="92" width="170" height="22" fill="#ffffff" stroke="#b9c2cb"/><text x="38" y="108" font-weight="bold">A01 Goods Receipt ▾</text>
+    <rect x="210" y="92" width="170" height="22" fill="#ffffff" stroke="#b9c2cb"/><text x="218" y="108" font-weight="bold">R01 Purchase Order ▾</text>
+    <rect x="390" y="92" width="150" height="22" fill="#feffe6" stroke="#b9c2cb"/><text x="398" y="108">4500000123</text>
+    <text x="560" y="108">Movement type:</text>
+    <rect x="670" y="92" width="60" height="22" fill="#f5f7f9" stroke="#b9c2cb"/><text x="682" y="108" font-weight="bold">101</text>
+    <text x="740" y="108">GR goods receipt</text>
+  </g>
+  <!-- header data -->
+  <rect x="14" y="126" width="1072" height="76" fill="#ffffff" stroke="#c4ccd4"/>
+  <g fill="#333">
+    <text x="30" y="150">Document date</text><rect x="150" y="136" width="100" height="20" fill="#f5f7f9" stroke="#b9c2cb"/><text x="156" y="151">18.03.2026</text>
+    <text x="280" y="150">Posting date</text><rect x="380" y="136" width="100" height="20" fill="#f5f7f9" stroke="#b9c2cb"/><text x="386" y="151">18.03.2026</text>
+    <text x="520" y="150">Delivery note</text><rect x="620" y="136" width="140" height="20" fill="#feffe6" stroke="#b9c2cb"/><text x="626" y="151">DL-88671</text>
+    <text x="30" y="184">Header text</text><rect x="150" y="170" width="440" height="20" fill="#f5f7f9" stroke="#b9c2cb"/><text x="156" y="185">Truck OD-02-AB-4471 · Seal 118842 · Dock 2</text>
+    <rect x="620" y="170" width="14" height="14" fill="#4a6a8a"/><text x="630" y="182" fill="#fff" font-size="11">✓</text>
+    <text x="642" y="184">Print GR slip (WE03, collective)</text>
+  </g>
+  <!-- item grid -->
+  <rect x="14" y="214" width="1072" height="112" fill="#ffffff" stroke="#c4ccd4"/>
+  <rect x="14" y="214" width="1072" height="26" fill="#4a6a8a"/>
+  <g fill="#ffffff" font-weight="bold" font-size="12">
+    <text x="22" y="232">Ln</text><text x="55" y="232">Material</text><text x="145" y="232">Short Text</text>
+    <text x="410" y="232">OK</text><text x="450" y="232">Qty in UnE</text><text x="540" y="232">Un</text>
+    <text x="580" y="232">SLoc</text><text x="640" y="232">Stock Type</text><text x="760" y="232">Plnt</text>
+    <text x="810" y="232">Open Qty</text><text x="900" y="232">Mvt</text>
+  </g>
+  <g fill="#333" font-size="12">
+    <text x="22" y="260">1</text><text x="55" y="260">100001</text><text x="145" y="260">Dell Latitude 5440 (i5/16GB/512GB)</text>
+    <rect x="408" y="248" width="14" height="14" fill="#4a6a8a"/><text x="418" y="260" fill="#fff" font-size="11">✓</text>
+    <text x="455" y="260" font-weight="bold">25</text><text x="540" y="260">EA</text>
+    <text x="580" y="260">MW01</text><text x="640" y="260">Unrestricted</text><text x="760" y="260">TM20</text>
+    <text x="815" y="260">25</text><text x="900" y="260">101 +</text>
+  </g>
+  <line x1="14" y1="272" x2="1086" y2="272" stroke="#e4e9ee"/>
+  <text x="22" y="296" fill="#98a4b0" font-size="12">2</text>
+  <line x1="14" y1="304" x2="1086" y2="304" stroke="#e4e9ee"/>
+  <!-- posting preview -->
+  <rect x="14" y="340" width="1072" height="216" fill="#ffffff" stroke="#c4ccd4"/>
+  <rect x="14" y="340" width="1072" height="26" fill="#dfe6ec"/>
+  <text x="24" y="358" font-weight="bold" fill="#354a5f">Resulting Documents (after Post)</text>
+  <g fill="#333" font-size="12">
+    <text x="30" y="390" font-weight="bold" fill="#4a6a8a">Material document 5000000891 · 18.03.2026</text>
+    <text x="30" y="412">TM20/MW01 unrestricted stock: 6 EA → 31 EA (+25)</text>
+    <text x="30" y="432">PO 4500000123 item 10: open qty 25 → 0 · delivery completed ✓ · PO history (EKBE) updated</text>
+    <text x="30" y="466" font-weight="bold" fill="#4a6a8a">Accounting document (automatic)</text>
+    <text x="30" y="488">89&#160;&#160;1310000 Stock — Trading Goods&#160;&#160;&#160;&#160;&#160;&#160;&#160;16,25,000.00&#160;&#160;Dr</text>
+    <text x="30" y="508">96&#160;&#160;2151000 GR/IR Clearing — Goods&#160;&#160;&#160;&#160;&#160;16,25,000.00&#160;&#160;Cr</text>
+    <text x="600" y="488">Moving avg. price: 64,822 → 64,965 INR</text>
+    <text x="600" y="508">Stock value TM20: 3,88,932 → 20,13,932 INR</text>
+  </g>
+  <rect y="600" width="1100" height="40" fill="#dfe6ec"/>
+  <circle cx="26" cy="620" r="8" fill="#2e7d32"/>
+  <text x="44" y="625" fill="#2e7d32" font-weight="bold">Material document 5000000891 posted</text>
+  <text x="900" y="625" fill="#555">MIGO ▸ S4P (1) 300</text>
+</svg>

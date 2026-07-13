@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="640" font-family="Segoe UI, Arial, sans-serif" font-size="13">
+  <rect width="1100" height="640" fill="#eff2f5"/>
+  <rect width="1100" height="34" fill="#354a5f"/>
+  <text x="14" y="22" fill="#ffffff" font-size="14" font-weight="bold">Create Purchase Order — Standard PO</text>
+  <text x="890" y="22" fill="#cfd8e0">S4P · Client 300 · ME21N</text>
+  <rect y="34" width="1100" height="26" fill="#dfe6ec"/>
+  <text x="14" y="52" fill="#333">Purchase Order&#160;&#160;&#160;Edit&#160;&#160;&#160;Goto&#160;&#160;&#160;Environment&#160;&#160;&#160;System&#160;&#160;&#160;Help</text>
+  <rect y="60" width="1100" height="22" fill="#fff3cd"/>
+  <text x="14" y="76" fill="#8a6d3b" font-size="12">⚠ SIMULATED SCREEN MOCKUP — created for the TechMart case study; not a real SAP system capture</text>
+  <!-- header -->
+  <g fill="#333">
+    <text x="30" y="106">Order type</text>
+    <rect x="120" y="92" width="180" height="20" fill="#feffe6" stroke="#b9c2cb"/><text x="126" y="107">NB Standard PO</text>
+    <text x="330" y="106">Vendor</text>
+    <rect x="390" y="92" width="280" height="20" fill="#feffe6" stroke="#b9c2cb"/><text x="396" y="107" font-weight="bold">200001 Dell India Pvt Ltd</text>
+    <text x="700" y="106">Doc. date</text>
+    <rect x="775" y="92" width="100" height="20" fill="#f5f7f9" stroke="#b9c2cb"/><text x="781" y="107">04.03.2026</text>
+  </g>
+  <g fill="#333">
+    <text x="30" y="134">Org data</text>
+    <text x="120" y="134">POrg TMCP · PGr T01 Hardware Team · CoCd TM01</text>
+    <text x="560" y="134">Payment: Z030 Net 30 · Incoterms: CIP Bengaluru</text>
+  </g>
+  <!-- item grid -->
+  <rect x="14" y="150" width="1072" height="120" fill="#ffffff" stroke="#c4ccd4"/>
+  <rect x="14" y="150" width="1072" height="26" fill="#4a6a8a"/>
+  <g fill="#ffffff" font-weight="bold" font-size="12">
+    <text x="22" y="168">Itm</text><text x="60" y="168">Material</text><text x="150" y="168">Short Text</text>
+    <text x="410" y="168">PO Qty</text><text x="470" y="168">Un</text><text x="505" y="168">Deliv. Date</text>
+    <text x="595" y="168">Net Price</text><text x="680" y="168">Curr</text><text x="725" y="168">Net Value</text>
+    <text x="830" y="168">Plnt</text><text x="880" y="168">SLoc</text><text x="930" y="168">Requisition</text>
+  </g>
+  <g fill="#333" font-size="12">
+    <text x="22" y="194">10</text><text x="60" y="194">100001</text><text x="150" y="194">Dell Latitude 5440 (i5/16GB/512GB)</text>
+    <text x="410" y="194">25</text><text x="470" y="194">EA</text><text x="505" y="194">18.03.2026</text>
+    <text x="595" y="194">65,000.00</text><text x="680" y="194">INR</text><text x="725" y="194">16,25,000.00</text>
+    <text x="830" y="194">TM20</text><text x="880" y="194">MW01</text><text x="930" y="194">0010000458/10</text>
+  </g>
+  <line x1="14" y1="206" x2="1086" y2="206" stroke="#e4e9ee"/>
+  <!-- item detail: conditions + invoice -->
+  <rect x="14" y="284" width="1072" height="270" fill="#ffffff" stroke="#c4ccd4"/>
+  <rect x="14" y="284" width="1072" height="26" fill="#dfe6ec"/>
+  <text x="24" y="302" font-weight="bold" fill="#354a5f">Item 10 — Conditions · Invoice · Confirmations</text>
+  <g fill="#333" font-size="12">
+    <text x="30" y="334" font-weight="bold" fill="#4a6a8a">Conditions (from info record 5300000012)</text>
+    <text x="30" y="356">PB00 Gross Price&#160;&#160;&#160;&#160;66,500.00 INR / 1 EA</text>
+    <text x="30" y="376">RA01 Discount %&#160;&#160;&#160;&#160;−2.26 % (−1,500.00)</text>
+    <text x="30" y="396" font-weight="bold">Net incl. disc.&#160;&#160;&#160;&#160;&#160;65,000.00 INR / 1 EA</text>
+    <text x="30" y="428" font-weight="bold" fill="#4a6a8a">Invoice tab</text>
+    <rect x="30" y="440" width="14" height="14" fill="#4a6a8a"/><text x="40" y="452" fill="#fff" font-size="11">✓</text>
+    <text x="52" y="452">GR-based IV</text>
+    <text x="170" y="452">Tax code: J5 (Input GST 18%)</text>
+    <text x="30" y="484" font-weight="bold" fill="#4a6a8a">Totals</text>
+    <text x="30" y="506">Net 16,25,000.00 + GST 2,92,500.00 = Gross 19,17,500.00 INR</text>
+    <text x="560" y="334" font-weight="bold" fill="#4a6a8a">Release Strategy (header)</text>
+    <text x="560" y="356">Group P2 · Strategy Q1 · Code 02 Head of Procurement</text>
+    <rect x="560" y="368" width="16" height="16" fill="#f9a825"/><text x="584" y="381">Pending release — output blocked</text>
+    <text x="560" y="428" font-weight="bold" fill="#4a6a8a">Confirmations</text>
+    <text x="560" y="450">Conf. control: Acknowledgment required</text>
+    <text x="560" y="470">AB 04.03.2026 — 25 EA promised 16.03.2026</text>
+    <text x="560" y="506" font-weight="bold" fill="#4a6a8a">Output (after release)</text>
+    <text x="560" y="526">PO_MAIL → orders.india@dell-example.com · form ZMM_PO_FORM_TM</text>
+  </g>
+  <rect y="600" width="1100" height="40" fill="#dfe6ec"/>
+  <circle cx="26" cy="620" r="8" fill="#2e7d32"/>
+  <text x="44" y="625" fill="#2e7d32" font-weight="bold">Standard PO 4500000123 created</text>
+  <text x="900" y="625" fill="#555">ME21N ▸ S4P (1) 300</text>
+</svg>

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="640" font-family="Segoe UI, Arial, sans-serif" font-size="13">
+  <rect width="1100" height="640" fill="#eff2f5"/>
+  <rect width="1100" height="34" fill="#354a5f"/>
+  <text x="14" y="22" fill="#ffffff" font-size="14" font-weight="bold">Create Purchase Requisition</text>
+  <text x="890" y="22" fill="#cfd8e0">S4P · Client 300 · ME51N</text>
+  <rect y="34" width="1100" height="26" fill="#dfe6ec"/>
+  <text x="14" y="52" fill="#333">Purchase Requisition&#160;&#160;&#160;Edit&#160;&#160;&#160;Environment&#160;&#160;&#160;System&#160;&#160;&#160;Help</text>
+  <rect y="60" width="1100" height="22" fill="#fff3cd"/>
+  <text x="14" y="76" fill="#8a6d3b" font-size="12">⚠ SIMULATED SCREEN MOCKUP — created for the TechMart case study; not a real SAP system capture</text>
+  <!-- header -->
+  <g fill="#333">
+    <text x="30" y="106">Document type</text>
+    <rect x="150" y="92" width="260" height="20" fill="#feffe6" stroke="#b9c2cb"/><text x="156" y="107">NB Purchase Requisition</text>
+    <text x="450" y="106">Source determination:</text>
+    <rect x="600" y="92" width="14" height="14" fill="#4a6a8a"/><text x="610" y="104" fill="#fff" font-size="11">✓</text>
+  </g>
+  <!-- item grid -->
+  <rect x="14" y="126" width="1072" height="150" fill="#ffffff" stroke="#c4ccd4"/>
+  <rect x="14" y="126" width="1072" height="26" fill="#4a6a8a"/>
+  <g fill="#ffffff" font-weight="bold" font-size="12">
+    <text x="22" y="144">Itm</text><text x="60" y="144">Material</text><text x="150" y="144">Short Text</text>
+    <text x="420" y="144">Qty</text><text x="470" y="144">Un</text><text x="510" y="144">Deliv. Date</text>
+    <text x="600" y="144">Plnt</text><text x="650" y="144">SLoc</text><text x="700" y="144">PGr</text>
+    <text x="750" y="144">Valn Price</text><text x="850" y="144">Total Value</text><text x="960" y="144">Fixed Vendor</text>
+  </g>
+  <g fill="#333" font-size="12">
+    <text x="22" y="170">10</text><text x="60" y="170">100001</text><text x="150" y="170">Dell Latitude 5440 (i5/16GB/512GB)</text>
+    <text x="415" y="170">25</text><text x="470" y="170">EA</text><text x="510" y="170">04.03.2026</text>
+    <text x="600" y="170">TM20</text><text x="650" y="170">MW01</text><text x="700" y="170">T01</text>
+    <text x="750" y="170">65,000.00</text><text x="850" y="170">16,25,000.00</text><text x="960" y="170">200001 Dell India</text>
+  </g>
+  <line x1="14" y1="182" x2="1086" y2="182" stroke="#e4e9ee"/>
+  <text x="22" y="204" fill="#98a4b0" font-size="12">20</text>
+  <line x1="14" y1="214" x2="1086" y2="214" stroke="#e4e9ee"/>
+  <!-- item detail -->
+  <rect x="14" y="290" width="1072" height="270" fill="#ffffff" stroke="#c4ccd4"/>
+  <rect x="14" y="290" width="1072" height="26" fill="#dfe6ec"/>
+  <text x="24" y="308" font-weight="bold" fill="#354a5f">Item 10 — Details</text>
+  <g fill="#333">
+    <text x="30" y="342" font-weight="bold" fill="#4a6a8a">Valuation</text>
+    <text x="30" y="366">Valuation price: 65,000.00 INR / 1 EA&#160;&#160;·&#160;&#160;Total value: 16,25,000.00 INR</text>
+    <text x="30" y="398" font-weight="bold" fill="#4a6a8a">Source of Supply</text>
+    <text x="30" y="422">Assigned: Vendor 200001 Dell India Pvt Ltd · Purch. Org TMCP · Info record 5300000012 (source list: fixed)</text>
+    <text x="30" y="454" font-weight="bold" fill="#4a6a8a">Release Strategy</text>
+    <text x="30" y="478">Release group P1 · Strategy S2 (two-level) · Status: Blocked</text>
+    <g font-size="12">
+      <rect x="30" y="492" width="16" height="16" fill="#c62828"/><text x="52" y="505">01 Dept/Warehouse Manager — pending</text>
+      <rect x="330" y="492" width="16" height="16" fill="#c62828"/><text x="352" y="505">02 Head of Procurement — pending</text>
+    </g>
+    <text x="30" y="540" font-weight="bold" fill="#4a6a8a">Item Text</text>
+    <text x="30" y="558" font-size="12" fill="#555">Allocation for XYZ Corp rollout, ref. quote TMQ-2026-118.</text>
+  </g>
+  <rect y="600" width="1100" height="40" fill="#dfe6ec"/>
+  <circle cx="26" cy="620" r="8" fill="#2e7d32"/>
+  <text x="44" y="625" fill="#2e7d32" font-weight="bold">Purchase requisition 0010000458 created</text>
+  <text x="900" y="625" fill="#555">ME51N ▸ S4P (1) 300</text>
+</svg>

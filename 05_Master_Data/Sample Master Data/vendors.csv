@@ -1,0 +1,17 @@
+Vendor,Name,City,State,GSTIN,PAN,PaymentTerms,PaymentTermsText,Currency,LeadTimeDays,OTIF_Percent,Rating,OrderEmail,Phone,ReconAccount,MinOrderValue_INR,AutoPOAllowed,POrgExtensions
+200001,Dell India Pvt Ltd,Bengaluru,Karnataka,29AAACD1234F1Z6,AAACD1234F,Z030,Net 30 days,INR,14,97.2,A,orders.india@dell-example.com,+91 80 4029 4100,2110000,50000,X,TMCP
+200002,HP India Sales Pvt Ltd,Gurugram,Haryana,06AAACH5678K1Z3,AAACH5678K,Z030,Net 30 days,INR,12,95.8,A,orders@hp-india-example.com,+91 124 460 2000,2110000,50000,X,TMCP
+200003,Lenovo India Pvt Ltd,Mumbai,Maharashtra,27AAACL9012M1Z8,AAACL9012M,Z030,Net 30 days,INR,15,93.4,A,orderdesk@lenovo-in-example.com,+91 22 6112 7300,2110000,50000,,TMCP
+200004,Logitech Electronics India,Chennai,Tamil Nadu,33AAACL3456P1Z1,AAACL3456P,Z045,Net 45 days,INR,10,96.1,A,b2b.orders@logitech-in-example.com,+91 44 4299 8500,2110000,10000,X,TMCP
+200005,Samsung India Electronics,Noida,Uttar Pradesh,09AAACS7890R1Z4,AAACS7890R,Z030,Net 30 days,INR,12,94.7,A,enterprise@samsung-in-example.com,+91 120 673 5000,2110000,50000,,TMCP
+200006,Canon India Pvt Ltd,Gurugram,Haryana,06AAACC2345T1Z9,AAACC2345T,Z045,Net 45 days,INR,11,92.3,B,sales.b2b@canon-in-example.com,+91 124 416 0000,2110000,25000,,TMCP
+200007,Cisco Systems India,Bengaluru,Karnataka,29AAACC6789V1Z2,AAACC6789V,Z045,Net 45 days,INR,21,91.8,B,partner.orders@cisco-in-example.com,+91 80 4426 0000,2110000,50000,,TMCP
+200008,TP-Link India Pvt Ltd,Mumbai,Maharashtra,27AAACT0123X1Z5,AAACT0123X,Z030,Net 30 days,INR,9,95.2,A,distribution@tplink-in-example.com,+91 22 4972 1100,2110000,10000,,TMCP
+200009,Asus Technology India,Mumbai,Maharashtra,27AAACA4567Z1Z0,AAACA4567Z,Z030,Net 30 days,INR,13,90.6,B,channel@asus-in-example.com,+91 22 6134 4400,2110000,25000,,TMCP
+200010,Kingston Technology India,New Delhi,Delhi,07AAACK8901B1Z7,AAACK8901B,Z015,Net 15 days,INR,8,96.9,A,orders@kingston-in-example.com,+91 11 4351 8800,2110000,10000,X,TMCP
+200011,Western Digital India,Bengaluru,Karnataka,29AAACW2345D1Z3,AAACW2345D,Z030,Net 30 days,INR,10,94.1,A,b2b@wd-in-example.com,+91 80 6714 5000,2110000,10000,,TMCP
+200012,Seagate Technology India,Pune,Maharashtra,27AAACS6789F1Z6,AAACS6789F,Z030,Net 30 days,INR,10,89.7,B,orders@seagate-in-example.com,+91 20 6740 3200,2110000,10000,,TMCP
+200013,Acer India Pvt Ltd,Bengaluru,Karnataka,29AAACA0123H1Z9,AAACA0123H,Z030,Net 30 days,INR,12,88.4,B,channelsales@acer-in-example.com,+91 80 2532 0000,2110000,25000,,TMCP
+200014,Epson India Pvt Ltd,Bengaluru,Karnataka,29AAACE4567J1Z2,AAACE4567J,Z045,Net 45 days,INR,11,93.8,A,corporate@epson-in-example.com,+91 80 3051 5000,2110000,25000,,TMCP
+200015,D-Link India Ltd,Mumbai,Maharashtra,27AAACD8901L1Z5,AAACD8901L,Z030,Net 30 days,INR,9,91.2,B,orders@dlink-in-example.com,+91 22 2652 6696,2110000,10000,,TMCP;TMEP
+200016,Schneider Electric IT (APC),Bengaluru,Karnataka,29AAACS2345N1Z8,AAACS2345N,Z045,Net 45 days,INR,12,92.7,B,apc.orders@se-in-example.com,+91 80 4155 8000,2110000,25000,,TMCP

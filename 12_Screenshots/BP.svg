@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="640" font-family="Segoe UI, Arial, sans-serif" font-size="13">
+  <rect width="1100" height="640" fill="#eff2f5"/>
+  <rect width="1100" height="34" fill="#354a5f"/>
+  <text x="14" y="22" fill="#ffffff" font-size="14" font-weight="bold">Maintain Business Partner — 200008, role Supplier (FLVN01)</text>
+  <text x="900" y="22" fill="#cfd8e0">S4P · Client 300 · BP</text>
+  <rect y="34" width="1100" height="26" fill="#dfe6ec"/>
+  <text x="14" y="52" fill="#333">Business Partner&#160;&#160;&#160;Edit&#160;&#160;&#160;Goto&#160;&#160;&#160;Extras&#160;&#160;&#160;System&#160;&#160;&#160;Help</text>
+  <rect y="60" width="1100" height="22" fill="#fff3cd"/>
+  <text x="14" y="76" fill="#8a6d3b" font-size="12">⚠ SIMULATED SCREEN MOCKUP — created for the TechMart case study; not a real SAP system capture</text>
+  <!-- role selector -->
+  <g fill="#333">
+    <text x="30" y="106">Business Partner</text>
+    <rect x="180" y="92" width="140" height="20" fill="#f5f7f9" stroke="#b9c2cb"/><text x="186" y="107" font-weight="bold">200008</text>
+    <text x="336" y="106">TP-Link India Pvt Ltd · Mumbai</text>
+    <text x="30" y="134">Change in BP role</text>
+    <rect x="180" y="120" width="300" height="20" fill="#feffe6" stroke="#b9c2cb"/><text x="186" y="135">FLVN01 Supplier</text>
+  </g>
+  <!-- tab strip -->
+  <rect x="14" y="152" width="1072" height="28" fill="#ffffff" stroke="#c4ccd4"/>
+  <text x="30" y="171" fill="#555">Address</text>
+  <text x="105" y="171" fill="#555">Identification</text>
+  <text x="210" y="171" fill="#555">Payment Transactions</text>
+  <rect x="370" y="152" width="180" height="28" fill="#4a6a8a"/>
+  <text x="386" y="171" fill="#fff">Purchasing Data (TMCP)</text>
+  <text x="570" y="171" fill="#555">Company Code Data (TM01)</text>
+  <!-- main panel -->
+  <rect x="14" y="180" width="1072" height="380" fill="#ffffff" stroke="#c4ccd4"/>
+  <text x="30" y="208" font-weight="bold" fill="#354a5f">Purchasing Organization TMCP — TechMart Central Procurement</text>
+  <g fill="#333">
+    <text x="30" y="240">Order currency</text><rect x="260" y="226" width="90" height="20" fill="#feffe6" stroke="#b9c2cb"/><text x="266" y="241">INR</text>
+    <text x="30" y="268">Terms of payment</text><rect x="260" y="254" width="90" height="20" fill="#feffe6" stroke="#b9c2cb"/><text x="266" y="269">Z030</text>
+    <text x="370" y="268">Net 30 days</text>
+    <text x="30" y="296">Incoterms</text><rect x="260" y="282" width="90" height="20" fill="#f5f7f9" stroke="#b9c2cb"/><text x="266" y="297">CIP</text>
+    <rect x="360" y="282" width="160" height="20" fill="#f5f7f9" stroke="#b9c2cb"/><text x="366" y="297">Mumbai</text>
+    <text x="30" y="324">Minimum order value</text><rect x="260" y="310" width="140" height="20" fill="#f5f7f9" stroke="#b9c2cb"/><text x="266" y="325">10,000.00</text>
+    <text x="30" y="352">Planned delivery time</text><rect x="260" y="338" width="70" height="20" fill="#f5f7f9" stroke="#b9c2cb"/><text x="266" y="353">9</text>
+    <text x="340" y="352">days</text>
+  </g>
+  <line x1="30" y1="374" x2="1060" y2="374" stroke="#dfe6ec"/>
+  <text x="30" y="400" font-weight="bold" fill="#354a5f">Control Data</text>
+  <g fill="#333">
+    <rect x="30" y="412" width="14" height="14" fill="#4a6a8a"/><text x="40" y="424" fill="#fff" font-size="11">✓</text>
+    <text x="52" y="424">GR-based invoice verification</text>
+    <rect x="330" y="412" width="14" height="14" fill="#4a6a8a"/><text x="340" y="424" fill="#fff" font-size="11">✓</text>
+    <text x="352" y="424">Acknowledgment required</text>
+    <rect x="630" y="412" width="14" height="14" fill="#ffffff" stroke="#b9c2cb"/>
+    <text x="652" y="424">Automatic purchase order</text>
+    <text x="30" y="456">Salesperson</text><rect x="260" y="442" width="220" height="20" fill="#f5f7f9" stroke="#b9c2cb"/><text x="266" y="457">R. Mehta, Channel Desk</text>
+    <text x="30" y="484">Telephone</text><rect x="260" y="470" width="220" height="20" fill="#f5f7f9" stroke="#b9c2cb"/><text x="266" y="485">+91 22 4972 1100</text>
+  </g>
+  <line x1="30" y1="506" x2="1060" y2="506" stroke="#dfe6ec"/>
+  <g fill="#333">
+    <text x="30" y="532" font-weight="bold" fill="#354a5f">Central data (other roles)</text>
+    <text x="30" y="552">FLVN00 · TM01: Recon acct 2110000 · Pmt methods N, R&#160;&#160;&#160;|&#160;&#160;&#160;General: GSTIN 27AAACT0123X1Z5 · PAN AAACT0123X</text>
+  </g>
+  <rect y="600" width="1100" height="40" fill="#dfe6ec"/>
+  <circle cx="26" cy="620" r="8" fill="#2e7d32"/>
+  <text x="44" y="625" fill="#2e7d32" font-weight="bold">Changes to business partner 200008 saved</text>
+  <text x="920" y="625" fill="#555">BP ▸ S4P (1) 300</text>
+</svg>

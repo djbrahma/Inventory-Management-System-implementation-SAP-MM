@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="640" font-family="Segoe UI, Arial, sans-serif" font-size="13">
+  <rect width="1100" height="640" fill="#eff2f5"/>
+  <!-- title bar -->
+  <rect width="1100" height="34" fill="#354a5f"/>
+  <text x="14" y="22" fill="#ffffff" font-size="14" font-weight="bold">Create Material 100037 (Trading goods)</text>
+  <text x="880" y="22" fill="#cfd8e0">S4P · Client 300 · MM01</text>
+  <!-- menu bar -->
+  <rect y="34" width="1100" height="26" fill="#dfe6ec"/>
+  <text x="14" y="52" fill="#333">Material&#160;&#160;&#160;Edit&#160;&#160;&#160;Goto&#160;&#160;&#160;Environment&#160;&#160;&#160;System&#160;&#160;&#160;Help</text>
+  <!-- simulated banner -->
+  <rect y="60" width="1100" height="22" fill="#fff3cd"/>
+  <text x="14" y="76" fill="#8a6d3b" font-size="12">⚠ SIMULATED SCREEN MOCKUP — created for the TechMart case study; not a real SAP system capture</text>
+  <!-- tab strip -->
+  <rect x="14" y="94" width="1072" height="28" fill="#ffffff" stroke="#c4ccd4"/>
+  <rect x="14" y="94" width="110" height="28" fill="#4a6a8a"/>
+  <text x="30" y="113" fill="#fff">Basic Data 1</text>
+  <text x="140" y="113" fill="#555">Purchasing</text>
+  <text x="230" y="113" fill="#555">MRP 1</text>
+  <text x="295" y="113" fill="#555">MRP 2</text>
+  <text x="360" y="113" fill="#555">Plant/Storage 1</text>
+  <text x="475" y="113" fill="#555">Accounting 1</text>
+  <!-- main panel -->
+  <rect x="14" y="122" width="1072" height="470" fill="#ffffff" stroke="#c4ccd4"/>
+  <text x="30" y="150" font-weight="bold" fill="#354a5f">General Data</text>
+  <!-- field rows -->
+  <g fill="#333">
+    <text x="30" y="180">Material</text><rect x="220" y="166" width="200" height="20" fill="#f5f7f9" stroke="#b9c2cb"/><text x="226" y="181" font-weight="bold">100037</text>
+    <text x="30" y="208">Description</text><rect x="220" y="194" width="360" height="20" fill="#feffe6" stroke="#b9c2cb"/><text x="226" y="209">Logitech C920 Pro HD Webcam</text>
+    <text x="30" y="236">Base Unit of Measure</text><rect x="220" y="222" width="80" height="20" fill="#feffe6" stroke="#b9c2cb"/><text x="226" y="237">EA</text>
+    <text x="330" y="236">each</text>
+    <text x="30" y="264">Material Group</text><rect x="220" y="250" width="120" height="20" fill="#feffe6" stroke="#b9c2cb"/><text x="226" y="265">WEBC</text>
+    <text x="360" y="264">Webcams &amp; Conferencing</text>
+    <text x="30" y="292">Division</text><rect x="220" y="278" width="80" height="20" fill="#f5f7f9" stroke="#b9c2cb"/><text x="226" y="293">00</text>
+    <text x="30" y="320">Gross Weight / Net Weight</text><rect x="220" y="306" width="90" height="20" fill="#f5f7f9" stroke="#b9c2cb"/><text x="226" y="321">0.260</text>
+    <rect x="320" y="306" width="90" height="20" fill="#f5f7f9" stroke="#b9c2cb"/><text x="326" y="321">0.160</text>
+    <text x="420" y="320">KG</text>
+    <text x="30" y="348">EAN/UPC</text><rect x="220" y="334" width="200" height="20" fill="#f5f7f9" stroke="#b9c2cb"/><text x="226" y="349">8901234100037</text>
+  </g>
+  <line x1="30" y1="372" x2="1060" y2="372" stroke="#dfe6ec"/>
+  <text x="30" y="398" font-weight="bold" fill="#354a5f">Organizational Levels (entered at start)</text>
+  <g fill="#333">
+    <text x="30" y="426">Plant</text><rect x="220" y="412" width="120" height="20" fill="#f5f7f9" stroke="#b9c2cb"/><text x="226" y="427">TM20</text>
+    <text x="360" y="426">TechMart Bengaluru</text>
+    <text x="30" y="454">Storage Location</text><rect x="220" y="440" width="120" height="20" fill="#f5f7f9" stroke="#b9c2cb"/><text x="226" y="455">MW01</text>
+    <text x="360" y="454">Main Warehouse</text>
+  </g>
+  <line x1="30" y1="478" x2="1060" y2="478" stroke="#dfe6ec"/>
+  <text x="30" y="504" font-weight="bold" fill="#354a5f">Key Values on Other Views (summary)</text>
+  <g fill="#333">
+    <text x="30" y="530">Purchasing: Group T02 · Value key TM1&#160;&#160;&#160;|&#160;&#160;&#160;MRP 1: Type VB · Reorder 20 · Lot size HB · Max 50</text>
+    <text x="30" y="556">MRP 2: Proc. F · Pl. deliv. 10 d · Safety 6&#160;&#160;&#160;|&#160;&#160;&#160;Accounting 1: Val. class 3100 · Price control V · ₹6,200.00</text>
+  </g>
+  <!-- status bar -->
+  <rect y="600" width="1100" height="40" fill="#dfe6ec"/>
+  <circle cx="26" cy="620" r="8" fill="#2e7d32"/>
+  <text x="44" y="625" fill="#2e7d32" font-weight="bold">Material 100037 created</text>
+  <text x="900" y="625" fill="#555">MM01 ▸ S4P (1) 300</text>
+</svg>

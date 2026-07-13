@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="640" font-family="Segoe UI, Arial, sans-serif" font-size="13">
+  <rect width="1100" height="640" fill="#eff2f5"/>
+  <rect width="1100" height="34" fill="#354a5f"/>
+  <text x="14" y="22" fill="#ffffff" font-size="14" font-weight="bold">Enter Incoming Invoice — Company Code TM01</text>
+  <text x="900" y="22" fill="#cfd8e0">S4P · Client 300 · MIRO</text>
+  <rect y="34" width="1100" height="26" fill="#dfe6ec"/>
+  <text x="14" y="52" fill="#333">Invoice Document&#160;&#160;&#160;Edit&#160;&#160;&#160;Goto&#160;&#160;&#160;Simulate&#160;&#160;&#160;System&#160;&#160;&#160;Help</text>
+  <rect y="60" width="1100" height="22" fill="#fff3cd"/>
+  <text x="14" y="76" fill="#8a6d3b" font-size="12">⚠ SIMULATED SCREEN MOCKUP — created for the TechMart case study; not a real SAP system capture</text>
+  <!-- basic data -->
+  <rect x="14" y="92" width="620" height="180" fill="#ffffff" stroke="#c4ccd4"/>
+  <rect x="14" y="92" width="620" height="24" fill="#dfe6ec"/>
+  <text x="24" y="109" font-weight="bold" fill="#354a5f">Basic Data</text>
+  <g fill="#333">
+    <text x="30" y="140">Transaction</text><rect x="150" y="126" width="140" height="20" fill="#f5f7f9" stroke="#b9c2cb"/><text x="156" y="141">Invoice</text>
+    <text x="30" y="168">Invoice date</text><rect x="150" y="154" width="100" height="20" fill="#feffe6" stroke="#b9c2cb"/><text x="156" y="169">19.03.2026</text>
+    <text x="290" y="168">Reference</text><rect x="370" y="154" width="160" height="20" fill="#feffe6" stroke="#b9c2cb"/><text x="376" y="169">INV-BLR-45812</text>
+    <text x="30" y="196">Amount</text><rect x="150" y="182" width="140" height="20" fill="#feffe6" stroke="#b9c2cb"/><text x="156" y="197" font-weight="bold">19,17,500.00</text>
+    <text x="300" y="196">INR</text>
+    <rect x="370" y="182" width="14" height="14" fill="#4a6a8a"/><text x="380" y="194" fill="#fff" font-size="11">✓</text>
+    <text x="392" y="196">Calculate tax</text>
+    <rect x="490" y="182" width="60" height="20" fill="#f5f7f9" stroke="#b9c2cb"/><text x="496" y="197">J5</text>
+    <text x="30" y="224">Tax amount</text><rect x="150" y="210" width="140" height="20" fill="#f5f7f9" stroke="#b9c2cb"/><text x="156" y="225">2,92,500.00</text>
+    <text x="30" y="252">Payment</text><text x="150" y="252">Z030 Net 30 days · Due 17.04.2026</text>
+  </g>
+  <!-- balance -->
+  <rect x="650" y="92" width="436" height="180" fill="#ffffff" stroke="#c4ccd4"/>
+  <rect x="650" y="92" width="436" height="24" fill="#dfe6ec"/>
+  <text x="660" y="109" font-weight="bold" fill="#354a5f">Balance</text>
+  <circle cx="700" cy="160" r="18" fill="#2e7d32"/>
+  <text x="732" y="152" fill="#333">Balance</text>
+  <text x="732" y="172" font-size="18" font-weight="bold" fill="#2e7d32">0.00 INR</text>
+  <text x="660" y="215" fill="#333">Vendor: 200001 Dell India Pvt Ltd</text>
+  <text x="660" y="235" fill="#333">Bengaluru · Recon acct 2110000</text>
+  <!-- PO reference grid -->
+  <rect x="14" y="286" width="1072" height="120" fill="#ffffff" stroke="#c4ccd4"/>
+  <rect x="14" y="286" width="1072" height="26" fill="#4a6a8a"/>
+  <g fill="#ffffff" font-weight="bold" font-size="12">
+    <text x="22" y="304">Itm</text><text x="60" y="304">Purchase Order</text><text x="180" y="304">Material</text>
+    <text x="270" y="304">Short Text</text><text x="530" y="304">Amount</text>
+    <text x="640" y="304">Quantity</text><text x="720" y="304">Un</text>
+    <text x="760" y="304">Tax</text><text x="810" y="304">GR Qty Basis</text><text x="940" y="304">OK</text>
+  </g>
+  <g fill="#333" font-size="12">
+    <text x="22" y="332">1</text><text x="60" y="332">4500000123 / 10</text><text x="180" y="332">100001</text>
+    <text x="270" y="332">Dell Latitude 5440 (i5/16GB/512GB)</text><text x="530" y="332">16,25,000.00</text>
+    <text x="648" y="332">25</text><text x="720" y="332">EA</text>
+    <text x="760" y="332">J5</text><text x="830" y="332">25 (GR-based IV)</text>
+    <rect x="938" y="320" width="14" height="14" fill="#4a6a8a"/><text x="948" y="332" fill="#fff" font-size="11">✓</text>
+  </g>
+  <line x1="14" y1="344" x2="1086" y2="344" stroke="#e4e9ee"/>
+  <!-- simulation -->
+  <rect x="14" y="420" width="1072" height="136" fill="#ffffff" stroke="#c4ccd4"/>
+  <rect x="14" y="420" width="1072" height="26" fill="#dfe6ec"/>
+  <text x="24" y="438" font-weight="bold" fill="#354a5f">Simulate — Posting Preview</text>
+  <g fill="#333" font-size="12">
+    <text x="30" y="468">PK&#160;&#160;Account&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;Amount (INR)</text>
+    <text x="30" y="490">31&#160;&#160;200001 Dell India Pvt Ltd&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;19,17,500.00&#160;&#160;Cr</text>
+    <text x="30" y="510">86&#160;&#160;2151000 GR/IR Clearing — Goods&#160;&#160;&#160;16,25,000.00&#160;&#160;Dr</text>
+    <text x="30" y="530">40&#160;&#160;1710000 GST Input Credit&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;2,92,500.00&#160;&#160;Dr</text>
+    <text x="620" y="490" fill="#2e7d32" font-weight="bold">3-way match: price ✓ (PO) · quantity ✓ (GR)</text>
+    <text x="620" y="510" fill="#2e7d32">No payment block — posts released</text>
+  </g>
+  <rect y="600" width="1100" height="40" fill="#dfe6ec"/>
+  <circle cx="26" cy="620" r="8" fill="#2e7d32"/>
+  <text x="44" y="625" fill="#2e7d32" font-weight="bold">Document no. 5105600234 created</text>
+  <text x="900" y="625" fill="#555">MIRO ▸ S4P (1) 300</text>
+</svg>
