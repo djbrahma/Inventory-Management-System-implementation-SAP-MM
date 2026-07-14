@@ -1,6 +1,6 @@
 # Inventory Management System using SAP MM
 
-**An end-to-end SAP S/4HANA Materials Management implementation case study for TechMart Pvt Ltd — a pan-India computer hardware distribution company.**
+**An end-to-end SAP S/4HANA Materials Management implementation case study for TechMart Digital Systems Pvt Ltd — a pan-India computer hardware distribution company.**
 
 ![SAP](https://img.shields.io/badge/SAP-S%2F4HANA%202023-0FAAFF?style=flat-square&logo=sap&logoColor=white)
 ![Module](https://img.shields.io/badge/Module-MM%20(Materials%20Management)-success?style=flat-square)
